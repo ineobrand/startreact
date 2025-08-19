@@ -1,0 +1,20 @@
+@import 'tailwindcss';
+
+@theme {
+    @keyframes shake {
+        5%{
+            transform: translateX(1030px)
+        }
+        40%{
+            transform: translateX(1030px) translateY(400px);
+        }
+        80%{
+            transform: translateX(0px) translateY(400px);
+        }
+        100{
+            transform: translateX(0px) translateY(0px);
+        }
+    }
+
+    --animate-shake : shake 6s ease-in-out infinite;
+}
